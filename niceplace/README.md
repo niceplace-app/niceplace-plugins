@@ -1,6 +1,6 @@
 # Niceplace
 
-Build and publish pages on your Niceplace site from your AI assistant: your own HTML, CSS and JavaScript, with your real courses, offers and communities, and manage your products, prices and coupons.
+Build and publish pages on your Niceplace site from your AI assistant: your own HTML, CSS and JavaScript, with your real courses, offers and communities; manage your products, prices and coupons; and build and run your courses, from your videos to the exams and the Guide, with your approval for what reaches your students.
 
 In Claude, add it from the plugin directory. In Claude Code you can also install it with:
 
