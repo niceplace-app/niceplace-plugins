@@ -1,0 +1,16 @@
+{
+  "name": "niceplace-plugins",
+  "description": "Niceplace's plugins: build your Niceplace site and shop from your AI assistant.",
+  "owner": {
+    "name": "Niceplace",
+    "url": "https://niceplace.app"
+  },
+  "plugins": [
+    {
+      "name": "niceplace",
+      "source": "./niceplace",
+      "description": "Build and publish pages on your Niceplace site from your AI assistant: your own HTML, CSS and JavaScript, with your real courses, offers and communities, and manage your products, prices and coupons.",
+      "version": "1.0.0"
+    }
+  ]
+}

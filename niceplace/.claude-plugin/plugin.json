@@ -1,0 +1,16 @@
+{
+  "name": "niceplace",
+  "displayName": "Niceplace",
+  "version": "1.0.0",
+  "description": "Build and publish pages on your Niceplace site from your AI assistant: your own HTML, CSS and JavaScript, with your real courses, offers and communities, and manage your products, prices and coupons.",
+  "author": {
+    "name": "Niceplace",
+    "url": "https://niceplace.app"
+  },
+  "license": "SEE LICENSE",
+  "icon": "./logo.png",
+  "documentationUrl": "https://niceplace.app/ayuda",
+  "supportUrl": "https://niceplace.app/ayuda",
+  "privacyPolicyUrl": "https://niceplace.app/legal/privacidad",
+  "termsOfServiceUrl": "https://niceplace.app/legal/terminos"
+}
