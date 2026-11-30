@@ -18,4 +18,4 @@ It also prepares your products, prices and coupons, and can put them on sale whe
 - **Local preview** (`skills/build-site/scripts/np-dev.mjs`, only when your assistant can run code on your computer): a small Node.js server with no dependencies that shows the site folder you are editing at http://localhost:2323. It only answers your own computer, and it reads your site's public data (courses, offers, the page script) from your Niceplace site address, without cookies or credentials. It uploads nothing: your assistant sends the changes through the MCP server when you say so.
 - Nothing else: no analytics, no other services.
 
-Privacy: https://niceplace.app/legal/privacidad. Terms: https://niceplace.app/legal/terminos. Help: https://niceplace.app/ayuda.
+How it works: https://niceplace.app/en/docs/ai-connections. Privacy: https://niceplace.app/en/legal/privacy. Terms: https://niceplace.app/en/legal/terms. Support: info@niceplace.app.

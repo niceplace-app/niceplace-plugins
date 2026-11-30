@@ -9,8 +9,8 @@
   },
   "license": "SEE LICENSE",
   "icon": "./logo.png",
-  "documentationUrl": "https://niceplace.app/ayuda",
-  "supportUrl": "https://niceplace.app/ayuda",
-  "privacyPolicyUrl": "https://niceplace.app/legal/privacidad",
-  "termsOfServiceUrl": "https://niceplace.app/legal/terminos"
+  "documentationUrl": "https://niceplace.app/en/docs/ai-connections",
+  "supportUrl": "https://niceplace.app/en/docs/ai-connections#support",
+  "privacyPolicyUrl": "https://niceplace.app/en/legal/privacy",
+  "termsOfServiceUrl": "https://niceplace.app/en/legal/terms"
 }
