@@ -1,6 +1,6 @@
 ---
 name: build-course
-description: Build and run the creator's courses on Niceplace: modules and lessons written in Markdown, lesson videos with their transcripts, exams, the course Guide, a preview to share, going live, and day-to-day work with her students (questions, enrolments, certificates, announcements) that always waits for her approval. Use whenever she asks for a course, a lesson, an exam, the Guide, her students or her course numbers.
+description: "Build and run the creator's courses on Niceplace: modules and lessons written in Markdown, lesson videos with their transcripts, exams, the course Guide, a preview to share, going live, and day-to-day work with her students (questions, enrolments, certificates, announcements) that always waits for her approval. Use whenever she asks for a course, a lesson, an exam, the Guide, her students or her course numbers."
 ---
 
 # Building and running courses on Niceplace

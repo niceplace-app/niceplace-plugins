@@ -1,6 +1,6 @@
 ---
 name: build-automation
-description: Build, test and run the creator's automations on Niceplace (Marketing › Automatizaciones): workflows that start from a sale, a subscription, a course event, a new contact or another platform's call, with steps in Niceplace and in her email, CRM and messaging tools, plus sub workflows, variables, connections and runs. Anything that moves money waits for her approval. Use whenever she asks for an automation, a workflow, a sequence, a webhook or what an automation did.
+description: "Build, test and run the creator's automations on Niceplace (Marketing › Automatizaciones): workflows that start from a sale, a subscription, a course event, a new contact or another platform's call, with steps in Niceplace and in her email, CRM and messaging tools, plus sub workflows, variables, connections and runs. Anything that moves money waits for her approval. Use whenever she asks for an automation, a workflow, a sequence, a webhook or what an automation did."
 ---
 
 Call `get_automation_kit` first: it adds her plan's limits and this month's use to this guide. Answer her in her language.
