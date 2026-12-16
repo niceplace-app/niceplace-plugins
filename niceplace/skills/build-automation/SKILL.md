@@ -27,7 +27,7 @@ Send them in order, in one call when they belong together (all or nothing):
 Every step's shape, and the empty step each kind starts as, is in get_step_catalog.
 
 ## Expressions
-Text fields are text with `{{ JSONata }}` segments; outside the braces the text is literal: `"Hola {{ trigger.contact.firstname }}"`, `"{{ trigger.data.amount * 2 }}"`, `"{{ $uppercase(steps.normalize.email) }}"`. A **data pill** is a path in braces.
+Text fields are text with `{{ JSONata }}` segments; outside the braces the text is literal: `"Hola {{ trigger.contact.firstname }}"`, `"{{ trigger.data.amount * 2 }}"`. A **data pill** is a path in braces.
 - `trigger`: the event envelope `{ id, type, occurredAt, contact: { id, email, firstname, lastname, phone, tags, custom_fields: { <fieldId>: value } }, data: {...} }`. A contact's custom field is `{{ trigger.contact.custom_fields.<fieldId> }}`, typed by the field (a «Sí / No» field is true/false).
 - `steps.<stepId>`: a previous step's output. HTTP call → `{ status, headers, body, durationMs }` (a JSON body comes parsed: `steps.call.body.id`); transform → the object of its fields; sub workflow → `{ inputs, output }`.
 - `vars.<NAME>`: her plain variables. A **secret** variable never enters an expression: it is written as a bare `{{NAME}}` and only works inside an HTTP step's path, query, headers and body, and in a connection's fields.
